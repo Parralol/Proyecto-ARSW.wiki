@@ -43,3 +43,28 @@ Concurrent Invaders is a multiplayer version of the classic Space Invaders game.
      - Players can collect power-ups and resources during gameplay.
      - Players can share collected power-ups and resources with each other.
      - The game provides visual and audio feedback when assistance is given and received.
+
+
+### As an Admin
+
+1. **Title**: Manage Game Sessions
+   - **Description**: As an admin, I want to manage game sessions so that I can ensure fair play and a good gaming experience.
+   - **Acceptance Criteria**:
+     - The admin can terminate any game session if needed.
+
+2. **Title**: Monitor Player Activity
+   - **Description**: As an admin, I want to monitor player activity to ensure compliance with game rules and prevent cheating.
+   - **Acceptance Criteria**:
+     - The admin can view player loggin logs.
+     - The admin can flag suspicious activities for further review.
+
+3. **Title**: Configure Game Settings
+
+   - **Description**: As an admin, I want to configure game settings so that I can adjust the game parameters for different gameplay experiences.
+   - **Acceptance Criteria**:
+     - The admin can adjust game difficulty settings.
+     - The admin can set the number of players required to start a game.
+     - The admin can customize game rules and power-ups available.
+
+
+
