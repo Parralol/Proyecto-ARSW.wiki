@@ -12,6 +12,13 @@ The main goal of this project is to develop a real-time Space Invaders game that
 
 Concurrent Invaders is a multiplayer version of the classic Space Invaders game. Players can join the game from different devices, collaborate in real-time, and enjoy an enhanced version of this timeless arcade classic.
 
+### Class diagram
+
+![image](https://github.com/Parralol/Proyecto-ARSW/assets/110953563/507b1354-4031-417b-aa88-dffc8d548e2c)
+
+
+
+
 ## User History
 
 ### As a Player
