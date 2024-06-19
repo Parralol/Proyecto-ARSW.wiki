@@ -1,5 +1,8 @@
 ## Concurrent Invaders
 
+<p align="center">
+<img src="https://github.com/Parralol/Proyecto-ARSW/assets/110953563/1d8c6379-15aa-4f75-8d7e-41163b5de1ca" width=50% height=50%></p>
+
 ## Author
 
 **Santiago Parra** - *Initial work* - [Parralol](https://github.com/Parralol)
@@ -10,7 +13,25 @@ The main goal of this project is to develop a real-time Space Invaders game that
 
 ## Description
 
+<p align="center">
+<img src="https://github.com/Parralol/Proyecto-ARSW/assets/110953563/bce7c445-2914-419f-8404-aed778c8007b" width=50% height=50%></p>
+
 Concurrent Invaders is a multiplayer version of the classic Space Invaders game. Players can join the game from different devices, collaborate in real-time, and enjoy an enhanced version of this timeless arcade classic.
+
+### Used technologies
+
+* Java: A versatile, object-oriented programming language known for its portability and used widely in enterprise applications.
+* Maven: Build automation tool for Java projects, simplifying dependency management and project configuration.
+* Azure: Microsoft's cloud platform offering a range of services including computing, storage, and databases, enabling scalable application deployment.
+* Spring: Comprehensive framework for building enterprise Java applications, offering features like dependency injection and modularity.
+* MySQL: A widely-used open-source relational database management system, known for its reliability and ease of use in web applications.
+
+### Used techniques
+
+* Factory method: Creational design pattern that defines an interface for creating objects, allowing subclasses to alter the type of objects that will be created.
+* Abstract Factory: Creational design pattern that provides an interface for creating families of related or dependent objects without specifying their concrete classes.
+* Builder: Creational design pattern that allows constructing complex objects step-by-step, separating the construction process from the final representation.
+
 
 ### Class diagram
 
@@ -44,6 +65,12 @@ Concurrent Invaders is a multiplayer version of the classic Space Invaders game.
      - Players can share collected power-ups and resources with each other.
      - The game provides visual and audio feedback when assistance is given and received.
 
+4. **Title**: Consult the leaderboards
+   - **Description**: As a player, I want to consult the leaderboard so that i now how well am i doing in contrast to others.
+   - **Acceptance criteria**:
+   - Players can check the leaderboard at all times
+   - A table must be displayed with the names of all players
+   - The leaderboard must be realtime.
 
 ### As an Admin
 
