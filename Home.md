@@ -22,21 +22,33 @@ Concurrent Invaders is a multiplayer version of the classic Space Invaders game.
 
 * **Java**: A versatile, object-oriented programming language known for its portability and used widely in enterprise applications.
 * **Maven**: Build automation tool for Java projects, simplifying dependency management and project configuration.
-* **Azure**: Microsoft's cloud platform offering a range of services including computing, storage, and databases, enabling scalable application deployment.
+* **AWS**: Amazon's cloud platform offering a range of services including computing, storage, and databases, enabling scalable application deployment.
 * **Spring**: Comprehensive framework for building enterprise Java applications, offering features like dependency injection and modularity.
-* **MySQL**: A widely-used open-source relational database management system, known for its reliability and ease of use in web applications.
+* **MongoDB**: A widely-used open-source relational database management system, known for its reliability and ease of use in web applications.
 
-### Used techniques
+### Used Design Patterns
 
 * **Factory method**: Creational design pattern that defines an interface for creating objects, allowing subclasses to alter the type of objects that will be created.
+
 * **Abstract Factory**: Creational design pattern that provides an interface for creating families of related or dependent objects without specifying their concrete classes.
+
 * **Builder**: Creational design pattern that allows constructing complex objects step-by-step, separating the construction process from the final representation.
+
+* **Observer**:  Lets you define a subscription mechanism to notify multiple objects about any events that happen to the object they’re observing.
+
+### Architectural design pattern used
+
+* **Client-server**: Architecture that is comprised of a client, which requests a service, and a server, which provides the the service.
+
+* **Event sourcing**: It sends a continuous stream of messages to a database, web server, log, or another target.
+
+* **MVC (Model-view-controller)**: Divides an application into three components. The model contains the application's data and main functionality; the view displays data and interacts with the user; and the controller handles user input and acts as the mediator between the model and the view.
+
 
 
 ### Class diagram
 
 ![ClassDiagram-1](https://github.com/user-attachments/assets/7fbe2b21-aa5f-4347-8672-6a8a2f1a71cf)
-
 
 In the following class diagram we have as the main class the _Invader_ class, this class which holds all information about the game currently being played, the players List and monsters List and items that will be displayed.
 
