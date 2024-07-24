@@ -35,14 +35,14 @@ Concurrent Invaders is a multiplayer version of the classic Space Invaders game.
 
 ### Class diagram
 
-![image](https://github.com/Parralol/Proyecto-ARSW/assets/110953563/507b1354-4031-417b-aa88-dffc8d548e2c)
+![ClassDiagram-1](https://github.com/user-attachments/assets/7fbe2b21-aa5f-4347-8672-6a8a2f1a71cf)
 
 
 In the following class diagram we have as the main class the _Invader_ class, this class which holds all information about the game currently being played, the players List and monsters List and items that will be displayed.
 
 As for the _Player_ class it holds four attributes: name, weapons, shield and score, this class is the only one to be able to interact with Weapon and Shield, since the power ups will be given at random and the items will be administered by the main class.
 
-as for the _Monster_ abstract class it will hold the alive, cost and lifes of each type of monster and for now, there are 4 types of monsters which flight pattern will be unique for each.
+as for the _Monster_ abstract class it will hold the alive, cost and lifes of each type of monster and for now, there are 3 types of monsters which flight pattern will be unique for each.
 
 
 ## User History
@@ -77,26 +77,23 @@ as for the _Monster_ abstract class it will hold the alive, cost and lifes of ea
    - A table must be displayed with the names of all players
    - The leaderboard must be realtime.
 
+5. **Title**: Change Name
+   - **Description**: As a player, I want to change my name so that i can differentiate my self from others.
+   - **Acceptance criteria**:
+   - Players can change their name at any time
+   - The player must change it's name before dying in order to have their name on leaderboard
+   - All other players must be able to see the changes in name
+
+
 ### As an Admin
 
-1. **Title**: Manage Game Sessions
-   - **Description**: As an admin, I want to manage game sessions so that I can ensure fair play and a good gaming experience.
-   - **Acceptance Criteria**:
-     - The admin can terminate any game session if needed.
-
-2. **Title**: Monitor Player Activity
+1. **Title**: Monitor Player Activity
    - **Description**: As an admin, I want to monitor player activity to ensure compliance with game rules and prevent cheating.
    - **Acceptance Criteria**:
      - The admin can view player loggin logs.
      - The admin can flag suspicious activities for further review.
 
-3. **Title**: Configure Game Settings
 
-   - **Description**: As an admin, I want to configure game settings so that I can adjust the game parameters for different gameplay experiences.
-   - **Acceptance Criteria**:
-     - The admin can adjust game difficulty settings.
-     - The admin can set the number of players required to start a game.
-     - The admin can customize game rules and power-ups available.
 
 
 
